@@ -1,15 +1,22 @@
-<h2>Angular Practise</h2>
+
 <!-- 1) Intro to signals
 <app-display-counter></app-display-counter> 
 <hr />
 <app-control-counter></app-control-counter>
   2) pipes basic
 <hr/>
-<app-pipes-example></app-pipes-example>-->
+<app-pipes-example></app-pipes-example>
 <h2>{{title() | trimText}}</h2>
 <h2>{{name()| trimText:5}}</h2>
 <h2>{{name()| trimText:1}}</h2>
-<!--use multiple pipes in one expresssion-->
+use multiple pipes in one expresssion
 <h2>{{name()| trimText:5 | uppercase}}</h2>
 <h2>{{amount() | currencyConvertor:96 | currency:'INR'}}</h2>
-<h2>{{amount() | currencyConvertor:10 | currency:'$'}}</h2>
+<h2>{{amount() | currencyConvertor:10 | currency:'$'}}</h2>-->
+
+<!-- routing -->
+ <app-header>
+ 
+ </app-header>
+ 
+ <router-outlet></router-outlet>
