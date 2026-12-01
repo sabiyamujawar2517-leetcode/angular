@@ -1,0 +1,12 @@
+<h2>{{title | uppercase}}</h2>
+<p>Welcome {{name() | titlecase}} to the world of Angular</p>
+<p>Your paycheck is {{paycheck() | currency:'USD':'symbol':'1.2-2'}}</p>
+<p>You work for {{company() | uppercase}}</p>
+<p>Today is {{date() | date:'fullDate'}}</p>
+<p>Today is {{date() | date:'dd'}}</p>
+<p>Today is {{date() | date:'mm'}}</p>
+<p>Today is {{date() | date:'yy'}}</p>
+<p>Today is {{date() | date:'dd/mm/yy'}}</p>
+<p>Today is {{date() | date:'short'}}</p>
+<hr/>
+<p>User Name: {{user | json}}</p>
