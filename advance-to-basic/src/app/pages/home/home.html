@@ -1,1 +1,15 @@
-<h1>home works!</h1>
+<h1>Home Profile</h1>
+<a routerLink="/profile"
+[queryParams]="{ name: userData().name, age: userData().age }"
+>Go To Profile</a>
+<br>
+<button (click)="navigateToProfile()">Go To Profile</button>
+
+<hr/>
+
+<a routerLink="/about/{{userData().name}}"
+>Go To About</a>
+<br>
+
+<a [routerLink]="['/about', userData().name, userData().age]">Go To About</a>
+<br>
