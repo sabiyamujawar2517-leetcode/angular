@@ -17,6 +17,9 @@ export const routes: Routes = [
   { path: 'login', component: Login },
  { path: 'users', component: Users },
   { path: 'users-details/:id', component: UsersDetails },
+  
+  //lazy loading of setting component
+    { path: 'settings', loadComponent: () => import('./pages/setting/setting').then((c)=>c.Setting) },
    // {path:'**',component: PageNotFound},
 
 ];
