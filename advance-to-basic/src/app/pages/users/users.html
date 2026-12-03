@@ -1,0 +1,6 @@
+<h1> User List</h1>
+<ul>
+    @for (users of userData(); track users.id) {
+       <li><a [routerLink]="['/users-details', users.id]">{{ users.name }}  </a></li>
+    }
+</ul>
