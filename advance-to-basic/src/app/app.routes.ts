@@ -4,6 +4,8 @@ import { About } from './pages/about/about';
 import { Profile } from './pages/profile/profile';
 import { Login } from './pages/login/login';
 import { PageNotFound } from './pages/page-not-found/page-not-found';
+import { Users } from './pages/users/users';
+import { UsersDetails } from './pages/users-details/users-details';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'home', pathMatch: 'full' },
@@ -13,7 +15,8 @@ export const routes: Routes = [
    { path: 'about/:name/:age', component: About },
   { path: 'profile', component: Profile },
   { path: 'login', component: Login },
-
+ { path: 'users', component: Users },
+  { path: 'users-details/:id', component: UsersDetails },
    // {path:'**',component: PageNotFound},
 
 ];
