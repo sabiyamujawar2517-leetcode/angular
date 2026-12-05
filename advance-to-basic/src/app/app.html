@@ -14,9 +14,41 @@ use multiple pipes in one expresssion
 <h2>{{amount() | currencyConvertor:96 | currency:'INR'}}</h2>
 <h2>{{amount() | currencyConvertor:10 | currency:'$'}}</h2>-->
 
-<!-- routing -->
+<!-- routing 
  <app-header>
  
  </app-header>
  
- <router-outlet></router-outlet>
+ <router-outlet></router-outlet>-->
+<h1>User-Reactive forms</h1>
+
+
+<form [formGroup]="userForm"
+  (ngSubmit)="submitForm()" method="post">
+<input type="text" formControlName="name" placeholder="Enter your name">
+@if(name?.hasError('required') && name?.touched) {
+  <p style="color:red">Name is required</p>
+}
+@if(name?.hasError('maxLength') && name?.touched) {
+  <p style="color:red">Name should not exceed 15 characters</p>
+}
+<br><br>
+<input type="text" formControlName="email" placeholder="Enter your email">
+@if(email?.hasError('required') && email?.touched) {
+  <p style="color:red">Email is required</p>
+}
+@if(email?.hasError('email') && email?.touched) {
+  <p style="color:red">Please enter a valid email</p>
+}
+<br><br>
+<input type="password" formControlName="password" placeholder="Enter your password">
+@if(password?.hasError('required') && password?.touched) {
+  <p style="color:red">Password is required</p>
+}
+@if(password?.hasError('minlength') && password?.touched) {
+  <p style="color:red">Password should be at least 6 characters long</p>
+}
+ <br><br>
+<button  [disabled]="userForm.invalid" type="submit">Submit</button>
+<button type="submit"(click)="reset()">Reset</button>
+</form>
